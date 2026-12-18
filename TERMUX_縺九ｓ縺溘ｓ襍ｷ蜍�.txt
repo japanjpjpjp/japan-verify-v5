@@ -1,0 +1,19 @@
+【Termux かんたん起動】
+
+1. ZIPを解凍して、そのフォルダをTermuxから開きます。
+2. 初回だけ： chmod +x start.sh
+3. 起動： ./start.sh
+4. 終了： Ctrl + C
+
+起動中はTermuxをタスクキルしないでください。
+Android設定 → アプリ → Termux → バッテリー →「制限なし」にします。
+画面消灯中も動かすため、Termux:APIアプリを入れておくと
+termux-wake-lock が使えます（未導入でも起動自体は可能）。
+
+この起動スクリプトはサイトの異常終了後に自動再起動します。
+ただしAndroidがTermux自体を強制終了した場合や端末再起動後は
+自動復帰を保証できません。完全な24時間稼働の保証ではありません。
+
+.env に DISCORD_TOKEN / OAUTH2_CLIENT_ID / OAUTH2_CLIENT_SECRET /
+REDIRECT_URI / DATABASE_URL を設定してください。
+秘密情報はチャットに貼らないでください。
